@@ -18,7 +18,7 @@ I build reliable backend systems and enjoy turning hard problems into well-teste
  
 ## 🌐 Featured
  
-- **[doktorhansen.dev](https://doktorhansen.dev)** — my personal site: an ASP.NET Core app with Google OIDC sign-in, role-aware navigation, and a full test suite, self-hosted on a k3s cluster (Raspberry Pi) with a CI/CD pipeline. Built end to end, operations included.
+- **[doktorhansen.net](https://doktorhansen.net)** — my personal site: an ASP.NET Core app with Google OIDC sign-in, role-aware navigation, and a full test suite, running on self-managed k3s on a cloud VPS (with a Raspberry Pi for development) and a CI/CD pipeline. Built end to end, operations included.
 ## 📚 Selected research
  
 - *Model checking constrained Markov reward models with uncertainties* — QEST 2019
@@ -28,4 +28,4 @@ I build reliable backend systems and enjoy turning hard problems into well-teste
  
 ## 📫 Elsewhere
  
-[LinkedIn](https://www.linkedin.com/in/mhansen90/) · [doktorhansen.dev](https://doktorhansen.dev)
+[LinkedIn](https://www.linkedin.com/in/mhansen90/) · [doktorhansen.net](https://doktorhansen.net)
